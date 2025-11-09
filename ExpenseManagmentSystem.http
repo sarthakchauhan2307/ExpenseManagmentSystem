@@ -1,0 +1,6 @@
+@ExpenseManagmentSystem_HostAddress = http://localhost:5027
+
+GET {{ExpenseManagmentSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
